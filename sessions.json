@@ -1,0 +1,85 @@
+{
+ "schema_version": 1,
+ "updated": "2026-12-12 13:07 PT",
+ "fields_note": "One entry per working session. Fields: id, name (YYYY-MM-DD HH:MM PT \u00b7 Session N: purpose), project, date, started_at, ended_at, summary, decisions (list), thread_link, open_item_ids (reminder ids still open), status (active | archived), model, skill_code, created_at, last_changed_at. Never delete; archive instead.",
+ "sessions": [
+  {
+   "id": "S-001",
+   "name": "2026-12-12 09:47 PT \u00b7 Session 1: Build a reusable prompt library and tracker",
+   "project": "LLM Best Practices, Prompt Engineering",
+   "date": "2026-12-12",
+   "started_at": "2026-12-12 09:47 PT",
+   "ended_at": "2026-12-12 12:55 PT",
+   "summary": "Built a 25-prompt library, private interactive tracker, three skills with launch codes alpha1/alpha2/alpha3, kanban Reminders, project registry and repo map. Wrapped up with alpha3.",
+   "decisions": [
+    "#1 skills over pasted prompts",
+    "#2 private JSON-fed tracker",
+    "#3 reuse CLAUDE/STATE/DECISIONS",
+    "#4 llm-primary-advisor repo as source of truth",
+    "#5 codes alpha1/2/3",
+    "#6 banner and clarify rule",
+    "#7 full skill rewrites",
+    "#8 kanban reminders",
+    "#9 PT timestamps",
+    "#10 Sonnet default",
+    "#11 chat-only projects unconnected",
+    "#12 webapp-testing not installed from here"
+   ],
+   "thread_link": "#cmsg_01DmuV6Dj5akbMNZi45w9jY1CztrpsAUFYChLaYLkpmVDE",
+   "open_item_ids": [
+    "R-001",
+    "R-002",
+    "R-003",
+    "R-005",
+    "R-010"
+   ],
+   "status": "active",
+   "model": "Opus 5.5 then Sonnet 5.5",
+   "skill_code": "alpha3 (wrap-up)",
+   "created_at": "2026-12-12 13:07 PT",
+   "last_changed_at": "2026-12-12 13:07 PT"
+  },
+  {
+   "id": "S-002",
+   "name": "2026-12-12 12:20 PT \u00b7 Session 2: Walk through advisor setup steps",
+   "project": "LLM Best Practices, Prompt Engineering",
+   "date": "2026-12-12",
+   "started_at": "2026-12-12 12:20 PT",
+   "ended_at": null,
+   "summary": "In progress. Walks CP through creating the repo, preferences text, password manager and the alpha1 test. Details not yet recorded; wrap up with alpha3 to fill this in.",
+   "decisions": [],
+   "thread_link": "#cmsg_01DmuV6Dj5akbMNZi45w9jY1URbzcTQycr51fkQz8vLTDW",
+   "open_item_ids": [
+    "R-001",
+    "R-002",
+    "R-003",
+    "R-005",
+    "R-010"
+   ],
+   "status": "active",
+   "model": "unknown",
+   "skill_code": "",
+   "created_at": "2026-12-12 13:07 PT",
+   "last_changed_at": "2026-12-12 13:07 PT"
+  },
+  {
+   "id": "S-003",
+   "name": "2026-12-12 11:25 PT \u00b7 Session 3: Build private backup vault for tracker",
+   "project": "LLM Best Practices, Prompt Engineering",
+   "date": "2026-12-12",
+   "started_at": "2026-12-12 11:25 PT",
+   "ended_at": null,
+   "summary": "Prepares the private backup vault files for llm-primary-advisor (export bundle, validate script, recovery steps). Waiting on CP to create the repo. Details not yet recorded; wrap up with alpha3 to fill this in.",
+   "decisions": [],
+   "thread_link": "#cmsg_01DmuV6Dj5akbMNZi45w9jY112GMJVZ8WM7FZ6JgrmoV9Y",
+   "open_item_ids": [
+    "R-001"
+   ],
+   "status": "active",
+   "model": "unknown",
+   "skill_code": "",
+   "created_at": "2026-12-12 13:07 PT",
+   "last_changed_at": "2026-12-12 13:07 PT"
+  }
+ ]
+}

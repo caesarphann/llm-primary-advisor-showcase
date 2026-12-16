@@ -1,0 +1,93 @@
+[
+ {
+  "rank": 1,
+  "repo": "prompt-eng-interactive-tutorial",
+  "purpose": "9-chapter prompting course plus appendix",
+  "take": "Core techniques: clear and direct, roles, separate data, output format, step-by-step, few-shot, avoiding hallucination",
+  "apply": "Prompt templates P12-P16",
+  "status": "active",
+  "caveat": "Uses Claude 3 Haiku; model advice dated",
+  "checked": "2026-12-12",
+  "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+  "created_at": "2026-12-12 10:12 PT",
+  "last_changed_at": "2026-12-12 10:13 PT"
+ },
+ {
+  "rank": 2,
+  "repo": "skills",
+  "purpose": "Official Agent Skills (SKILL.md), spec, template, skill-creator",
+  "take": "Turn repeated prompts into on-demand skills",
+  "apply": "Skill candidates; P24",
+  "status": "active",
+  "caveat": "",
+  "checked": "2026-12-12",
+  "url": "https://github.com/anthropics/skills",
+  "created_at": "2026-12-12 10:12 PT",
+  "last_changed_at": "2026-12-12 10:13 PT"
+ },
+ {
+  "rank": 3,
+  "repo": "claude-code-playground",
+  "purpose": "DevRel Claude Code setups: hooks, CLAUDE.md, settings, workflows",
+  "take": "CLAUDE.md and settings patterns, hooks",
+  "apply": "P05 CLAUDE_CONTEXT.md; per-project settings",
+  "status": "active",
+  "caveat": "Self-described as not best-practice canon; may break",
+  "checked": "2026-12-12",
+  "url": "https://github.com/anthropics/claude-code-playground",
+  "created_at": "2026-12-12 10:12 PT",
+  "last_changed_at": "2026-12-12 10:13 PT"
+ },
+ {
+  "rank": 4,
+  "repo": "claude-plugins-official",
+  "purpose": "Anthropic's own plugins marketplace (43 plugins)",
+  "take": "Ready-made workflows: feature-dev, code-review, claude-md-management, session-report",
+  "apply": "P17-P22",
+  "status": "active",
+  "caveat": "Repo says PRs not actively maintained",
+  "checked": "2026-12-12",
+  "url": "https://github.com/anthropics/claude-plugins-official",
+  "created_at": "2026-12-12 10:12 PT",
+  "last_changed_at": "2026-12-12 10:13 PT"
+ },
+ {
+  "rank": 5,
+  "repo": "claude-quickstarts",
+  "purpose": "Example apps: agents, computer use, browser use, managed agents",
+  "take": "Reference architectures",
+  "apply": "When building on the Claude API",
+  "status": "active",
+  "caveat": "",
+  "checked": "2026-12-12",
+  "url": "https://github.com/anthropics/claude-quickstarts",
+  "created_at": "2026-12-12 10:12 PT",
+  "last_changed_at": "2026-12-12 10:13 PT"
+ },
+ {
+  "rank": 6,
+  "repo": "knowledge-work-plugins",
+  "purpose": "Role-based plugins (sales, legal, finance, marketing...)",
+  "take": "How to package role context, commands, connectors",
+  "apply": "Non-coding professional work",
+  "status": "active",
+  "caveat": "",
+  "checked": "2026-12-12",
+  "url": "https://github.com/anthropics/knowledge-work-plugins",
+  "created_at": "2026-12-12 10:12 PT",
+  "last_changed_at": "2026-12-12 10:13 PT"
+ },
+ {
+  "rank": 7,
+  "repo": "launch-your-agent",
+  "purpose": "Skill that interviews, scopes, launches and grades a Managed Agent",
+  "take": "Interview, scope, grade, iterate loop",
+  "apply": "Managed Agent projects only; informs P01",
+  "status": "active",
+  "caveat": "Token-heavy by design; reference only",
+  "checked": "2026-12-12",
+  "url": "https://github.com/anthropics/launch-your-agent",
+  "created_at": "2026-12-12 10:12 PT",
+  "last_changed_at": "2026-12-12 10:13 PT"
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "id": "PRJ-01",
+  "name": "AI dashboards: E-commerce Ops Dashboard (Project 1)",
+  "repo": "caesarphann/ecommerce-ops-dashboard",
+  "status": "active, Milestone 4 complete",
+  "structure": "structured",
+  "purpose": "Interactive operations dashboard for a VP of Operations, rebuilt from a Tableau original with Python and Claude Code. Answers: on track, losing revenue, fulfilment, growth drivers.",
+  "stack": "Python 3.13 ETL (pandas, pandera, pyarrow, boto3) -> Cloudflare R2 -> Astro + TypeScript + Apache ECharts, on Cloudflare Workers static assets. Config in YAML; insights are rules, not an LLM (no runtime tokens).",
+  "depends_on": [
+   "PRJ-02"
+  ],
+  "feeds": [
+   "PRJ-02",
+   "PRJ-05"
+  ],
+  "notes": "Live under the hub's address through a service binding. Has CLAUDE.md, STATE.md and DECISIONS.md (33 entries). Open: README source URL and licence, hub card direct link and real thumbnail, optional scheduled refresh in GitHub Actions. Data refresh is manual on Windows (docs/REFRESH.md).",
+  "created_at": "2026-12-12 10:21 PT",
+  "last_changed_at": "2026-12-12 11:33 PT",
+  "context_file": "CLAUDE.md in the repo root (plays the role of CLAUDE_CONTEXT.md)",
+  "context_fallback": "contexts/PRJ-01-ai-dashboards.md"
+ },
+ {
+  "id": "PRJ-02",
+  "name": "Portfolio site (portfolio-hub)",
+  "repo": "caesarphann/portfolio-hub",
+  "status": "active, Session 7 complete",
+  "structure": "structured",
+  "purpose": "Link-only, unlisted portfolio: Tableau and AI-built dashboards, case studies, resume. Aimed at senior analyst and analytics manager roles.",
+  "stack": "Astro 7 + TypeScript + plain CSS, content in typed YAML/Markdown files, Cloudflare Workers static assets (free), GitHub Actions CI with link and privacy checks.",
+  "depends_on": [
+   "PRJ-01"
+  ],
+  "feeds": [],
+  "notes": "Unlisted via robots.txt, headers and meta noindex; no sitemap or analytics without approval. Phone number never published. Hosts each AI-built project through a service binding and a router worker. Has CLAUDE.md, STATE.md and DECISIONS.md (30 entries). The private tracker and hubs must never be linked from it.",
+  "created_at": "2026-12-12 10:21 PT",
+  "last_changed_at": "2026-12-12 11:33 PT",
+  "context_file": "CLAUDE.md in the repo root (plays the role of CLAUDE_CONTEXT.md)",
+  "context_fallback": "contexts/PRJ-02-portfolio-site.md"
+ },
+ {
+  "id": "PRJ-03",
+  "name": "Vibe coding",
+  "repo": "",
+  "status": "active",
+  "structure": "loose",
+  "purpose": "Less structured; not a focus yet.",
+  "stack": "unknown",
+  "depends_on": [],
+  "feeds": [],
+  "notes": "",
+  "created_at": "2026-12-12 10:21 PT",
+  "last_changed_at": "2026-12-12 11:33 PT",
+  "context_file": null,
+  "context_fallback": "contexts/PRJ-03-vibe-coding.md"
+ },
+ {
+  "id": "PRJ-04",
+  "name": "Interview questions and best practices",
+  "repo": "",
+  "status": "active",
+  "structure": "loose",
+  "purpose": "Less structured; not a focus yet.",
+  "stack": "unknown",
+  "depends_on": [],
+  "feeds": [],
+  "notes": "",
+  "created_at": "2026-12-12 10:21 PT",
+  "last_changed_at": "2026-12-12 11:33 PT",
+  "context_file": null,
+  "context_fallback": "contexts/PRJ-04-interview-questions-and-best-practices.md"
+ },
+ {
+  "id": "PRJ-05",
+  "name": "Next interactive dashboard (planned, inside AI dashboards)",
+  "repo": "",
+  "status": "planned",
+  "structure": "planned",
+  "purpose": "Another interactive dashboard built from the Project 1 layout, as its own goal and thread.",
+  "stack": "inherits PRJ-01 (hub #4, #9, #11)",
+  "depends_on": [
+   "PRJ-01",
+   "PRJ-02"
+  ],
+  "feeds": [
+   "PRJ-02"
+  ],
+  "notes": "Hub STATE.md next step: new repo from the Project 1 layout, one `services` line and one `previews.services` line. Good first test of the advisor.",
+  "created_at": "2026-12-12 10:21 PT",
+  "last_changed_at": "2026-12-12 11:33 PT",
+  "context_file": null,
+  "context_fallback": "contexts/PRJ-05-next-interactive-dashboard-planned-insid.md"
+ }
+]

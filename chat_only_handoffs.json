@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "updated": "2026-12-12 13:07 PT",
+ "fields_note": "Handoff records for chat-only projects (no repo, so nowhere to write STATE.md or DECISIONS.md). Fields: id, project, session_name, date, goal, what_done (list), decisions (list), open_items (list of text), open_item_ids, next_step, resume_prompt (ready to paste into a new chat), model, skill_code, status (active | archived), created_at, last_changed_at. Never delete; archive instead.",
+ "template": {
+  "id": "CH-001",
+  "project": "Vibe coding",
+  "session_name": "YYYY-MM-DD HH:MM PT \u00b7 Session N: purpose",
+  "date": "YYYY-MM-DD",
+  "goal": "",
+  "what_done": [],
+  "decisions": [],
+  "open_items": [],
+  "open_item_ids": [],
+  "next_step": "",
+  "resume_prompt": "Use alpha3 to resume [project]. Last session: [name]. Goal: [goal]. Done: [list]. Decisions: [list]. Open items: [list]. Next step: [step]. Continue from there.",
+  "model": "",
+  "skill_code": "alpha3",
+  "status": "active",
+  "created_at": "",
+  "last_changed_at": ""
+ },
+ "items": []
+}

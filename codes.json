@@ -1,0 +1,233 @@
+{
+ "schema_version": 1,
+ "updated": "2026-12-15 10:12 PT",
+ "fields_note": "Launch codes name a saved configuration of the primary advisor. Format: alphaN, where N is the number (alpha1, alpha2, alpha3). A variant adds a lowercase letter: alpha1a, alpha1b. The code stays stable; the version field (1.0, 1.1) tracks changes to what it does. Accepted spellings: alpha1, alpha 1, Alpha1, ALPHA-1, alpha01, alpha001 (case-insensitive).",
+ "naming": {
+  "format": "alphaN[letter]",
+  "examples": [
+   "alpha1",
+   "alpha2",
+   "alpha3",
+   "alpha1a",
+   "alpha1b"
+  ],
+  "rules": [
+   "Numbers are not zero-padded (alpha1, not alpha01); the skills still accept padded spellings",
+   "A trailing lowercase letter is a variant of the base code, never a new base",
+   "Versions live in the version field, not in the code",
+   "Never reuse a retired code; archive it with a reason"
+  ]
+ },
+ "codes": [
+  {
+   "id": "alpha1",
+   "number": 1,
+   "name": "New project kickoff",
+   "skill": "project-kickoff",
+   "status": "active",
+   "version": "1.0",
+   "when_to_use": "Starting a brand-new project or a major new goal.",
+   "example": "Use alpha1. I want to [goal and concrete outcome].",
+   "configuration": {
+    "rules": [
+     "Interview first: up to 5 questions, one at a time",
+     "No production code until the spec is approved",
+     "Default to Sonnet; say why if Opus is needed",
+     "State what was understood; ask if code, goal or outcome is unclear"
+    ],
+    "reads": [
+     "The user's message",
+     "prompts.json (library)",
+     "projects.json (registry)"
+    ],
+    "checks_registry_projects": [
+     "All registry projects, to catch overlap and dependencies"
+    ],
+    "model_default": "latest Sonnet; flag if Opus is needed",
+    "outputs": [
+     "Scope interview",
+     "Architecture map if code exists",
+     "Two-part spec",
+     "Starter CLAUDE.md, STATE.md, DECISIONS.md",
+     "Advisor pass on main choices"
+    ]
+   },
+   "variants": [
+    {
+     "id": "alpha1a",
+     "name": "Full kickoff (alias: plain alpha1)",
+     "skill": "project-kickoff",
+     "variant_of": "alpha1",
+     "status": "active (tested: alpha1a)",
+     "version": "1.1",
+     "when_to_use": "New project or major goal; full scoping.",
+     "example": "alpha1a I want to [goal]",
+     "created_at": "2026-12-15 10:00 PT",
+     "history": [
+      {
+       "at": "2026-12-15 10:00 PT",
+       "change": "CP: alpha1a = full process; plain alpha1 is an alias. Skill rewrite proposed, not yet saved."
+      },
+      {
+       "at": "2026-12-15 10:02 PT",
+       "change": "Skill saved to claude.ai by CP. Not yet tested."
+      },
+      {
+       "at": "2026-12-15 10:05 PT",
+       "change": "Test passed: 'alpha1a' loaded project-kickoff, banner (alpha1a), no choice card, interview started. Still to test: alpha1 alias, alpha1b, escalation."
+      },
+      {
+       "at": "2026-12-15 10:07 PT",
+       "change": "Test passed: 'run alpha1 I want to learn agentic workflows' loaded project-kickoff, banner (alpha1a), interview started. Alias works. Still to test: alpha1b, escalation."
+      }
+     ],
+     "last_changed_at": "2026-12-15 10:07 PT"
+    },
+    {
+     "id": "alpha1b",
+     "name": "Quick task (search or small add)",
+     "skill": "quick-task",
+     "variant_of": "alpha1",
+     "status": "active (v1.1 saved; v1.2 fix proposed)",
+     "version": "1.2",
+     "when_to_use": "One-time quick search, lookup or small add; no interview or spec.",
+     "example": "alpha1b find the current price of X",
+     "configuration": {
+      "rules": [
+       "Banner shows (alpha1b)",
+       "One clarifying question at most",
+       "Registry glance, Sonnet default, cite sources",
+       "Escalate to alpha1a/alpha2 if production, money, deletion, outside sends, over 3 steps or more than one project"
+      ],
+      "outputs": [
+       "Result, uncertainty, one next step"
+      ]
+     },
+     "created_at": "2026-12-15 10:00 PT",
+     "history": [
+      {
+       "at": "2026-12-15 10:00 PT",
+       "change": "Renamed from alpha1a (which was only used in tests 2026-12-12 to 12-15). Skill rewrite proposed, not yet saved."
+      },
+      {
+       "at": "2026-12-15 10:02 PT",
+       "change": "Skill saved to claude.ai by CP. Not yet tested."
+      },
+      {
+       "at": "2026-12-15 10:09 PT",
+       "change": "Test: 'Alpha-1b explain how to incorporate graphify' loaded quick-task, banner (alpha1b), no interview. Issue: asked 2 questions instead of one, and did not search first. Tweak proposed. Escalation still untested."
+      },
+      {
+       "at": "2026-12-15 10:12 PT",
+       "change": "Test FAILED: 'alpha1b build me a dashboard' asked a question instead of escalating (clarify step ran before escalate rule). v1.2 proposed: step 0 triage before any question, builds always escalate, search-first, never two questions."
+      }
+     ],
+     "last_changed_at": "2026-12-15 10:12 PT"
+    }
+   ],
+   "created_at": "2026-12-12 12:13 PT",
+   "last_changed_at": "2026-12-15 10:02 PT",
+   "history": [
+    {
+     "at": "2026-12-12 12:13 PT",
+     "change": "Created. Banner shows the code; skill asks for clarification when the code, project, goal or outcome is unclear."
+    },
+    {
+     "at": "2026-12-12 12:17 PT",
+     "change": "Renamed from ALPHA-0N style to alphaN style at your request."
+    }
+   ]
+  },
+  {
+   "id": "alpha2",
+   "number": 2,
+   "name": "New session or development in an existing project",
+   "skill": "project-advisor",
+   "status": "active",
+   "version": "1.0",
+   "when_to_use": "Starting a new session, feature or choice inside a project that already exists.",
+   "example": "Use alpha2 for [project]: [task].",
+   "configuration": {
+    "rules": [
+     "Read the project's CLAUDE.md, STATE.md and DECISIONS.md first; do not re-suggest rejected or solved items",
+     "Challenge weak choices; compare alternatives on cost, efficiency, continuity, difficulty, sustainability, integration",
+     "Report impact on other projects, tools and systems",
+     "Numbered steps an entry-level analyst can follow, plus 3 to 5 key terms",
+     "State what was understood; ask if project, task or outcome is unclear"
+    ],
+    "reads": [
+     "The project's CLAUDE.md, STATE.md, DECISIONS.md",
+     "projects.json (registry)",
+     "repos.json (repo map)"
+    ],
+    "checks_registry_projects": [
+     "The named project, plus anything it depends on or feeds"
+    ],
+    "model_default": "latest Sonnet; flag if Opus is needed",
+    "outputs": [
+     "Resource check",
+     "Challenge",
+     "Alternatives table",
+     "Impact list",
+     "Steps and key terms"
+    ]
+   },
+   "variants": [],
+   "created_at": "2026-12-12 12:13 PT",
+   "last_changed_at": "2026-12-12 12:17 PT",
+   "history": [
+    {
+     "at": "2026-12-12 12:13 PT",
+     "change": "Created. Banner shows the code; skill asks for clarification when the code, project, goal or outcome is unclear."
+    },
+    {
+     "at": "2026-12-12 12:17 PT",
+     "change": "Renamed from ALPHA-0N style to alphaN style at your request."
+    }
+   ]
+  },
+  {
+   "id": "alpha3",
+   "number": 3,
+   "name": "Wrap-up and handoff",
+   "skill": "session-handoff",
+   "status": "active",
+   "version": "1.0",
+   "when_to_use": "Ending a milestone or session, or resuming a project after time away.",
+   "example": "Use alpha3 for [project].",
+   "configuration": {
+    "rules": [
+     "Overwrite STATE.md; append to DECISIONS.md, never delete",
+     "Name the session YYYY-MM-DD HH:MM PT, Session N, purpose",
+     "End with a what-to-test list",
+     "When resuming: read first, recap with line references, list open items"
+    ],
+    "reads": [
+     "The project's CLAUDE.md, STATE.md, DECISIONS.md"
+    ],
+    "checks_registry_projects": [
+     "The named project and the projects it feeds, to note downstream updates"
+    ],
+    "model_default": "latest Sonnet; flag if Opus is needed",
+    "outputs": [
+     "Updated STATE.md",
+     "New DECISIONS.md entries",
+     "Recap or what-to-test list"
+    ]
+   },
+   "variants": [],
+   "created_at": "2026-12-12 12:13 PT",
+   "last_changed_at": "2026-12-12 12:17 PT",
+   "history": [
+    {
+     "at": "2026-12-12 12:13 PT",
+     "change": "Created. Banner shows the code; skill asks for clarification when the code, project, goal or outcome is unclear."
+    },
+    {
+     "at": "2026-12-12 12:17 PT",
+     "change": "Renamed from ALPHA-0N style to alphaN style at your request."
+    }
+   ]
+  }
+ ]
+}
